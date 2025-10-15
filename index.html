@@ -1,0 +1,289 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'poppins', sans-serif;
+        }
+
+        body{
+            background: linear-gradient(to right, #346c34, #7b5e2e);
+            color: white;
+        }
+        /* NAVBAR boshlandi */
+        .navbar{
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 80px;
+            margin-right: 0px;
+            z-index: 1000;
+            background: rgba(39, 59, 46, 0.8);
+        }
+
+        .logo-1{
+        width: 25px;
+        height: 25px;
+        margin-left: 190px;
+        }
+ 
+        .logo{
+            font-size: 24px;
+            margin-right: 550px;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 30px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: rgb(255, 255, 255);
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover{
+            color: #c2c2c2;
+        }
+        .btn-outline{
+            border: 1px solid white;
+            padding: 8px 15px;
+            border-radius: 20px;
+        }
+        /* NAVBAR tugadi */
+                            /* BODY asosiy qism boshlandi */
+        .hero{
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            padding: 80px;
+            min-height: 80vh;
+        }
+
+        .hero-img img{
+            margin-top: 40px;
+            width: 380px;
+        }
+
+        .hero-img p{
+            text-align: center;
+            margin-top: 10px;
+            color: #ddd;
+            font-size: 15px;
+        }
+
+        .hero-text{
+            max-width: 450px;
+        }
+
+        .hero-text h5{
+            color: #cecece;
+            margin-bottom: 10px;
+        }
+
+        .hero-text h1{
+            font-size: 55px;
+            font-weight: 900;
+            line-height: 1.1;
+            margin-bottom: 20px;
+        }
+
+        .hero-text p{
+            color: #ddd;
+            margin-bottom: 30px;
+        }
+            .btn-bookNow {
+                background: #ff4d00;
+                color: white;
+                padding: 10px 25px;
+                border-radius: 8px;
+                text-decoration: none;
+                font-weight: 600;
+                transition: 0.3s;
+            }
+
+            .btn-bookNow:hover{
+                background: #ff6f00;
+            }
+            /* BODY asosiy qism tugadi */
+
+            .category{
+                text-align: center;
+                padding: 100px 80px;
+            }
+
+            .category h2{
+                font-size: 32px;
+                font-weight: 700;
+                margin-bottom: 60px;
+                color: #fff;
+            }
+
+            .category-container{
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                gap: 60px;
+                flex-wrap: wrap;
+            }
+
+            .category-box{
+                background: transparent;
+                padding: 30px;
+                border-radius: 20px;
+                width: 250px;
+            }
+
+            .category-box img:hover{
+                transform: translateY(-20px);
+                transition: all 0.3s ease-in-out;
+            }
+
+            .category-box img{
+                width: 200px;
+                transition: all 0.3s ease-in-out;
+            }
+/* ------------------------------------------------------------- */
+            
+
+                .midl-container{
+                 display: flex;
+            align-items: center;
+            justify-content: space-around;
+            padding: 80px;
+            min-height: 80vh;
+             }
+            
+            .midl-container h2{
+                font-size: 32px;
+                font-weight: 700;
+                margin-bottom: 60px;
+                color: #fff;
+            }
+
+              .container-box{
+                background: transparent;
+                padding: 30px;
+                border-radius: 20px;
+                width: 400px;
+            }
+
+         
+            
+            .container-box p{
+                color: #ddd;
+            }
+
+            .button-midl{
+                 background: #ff4d00;
+                color: white;
+                padding: 10px 25px;
+                border-radius: 8px;
+                text-decoration: none;
+                font-weight: 600;
+                transition: 0.3s;
+            }
+
+             .button-midl:hover{
+                background: #ff6f00;
+            }
+
+               img{
+                width: 400px;
+                position: relative;
+                animation: myAnimation 2s ease-in-out infinite alternate;
+            }
+
+            @keyframes myAnimation {
+
+  0%  { top:0px;}
+  50%  { top:-20px;}
+100% { top:0px;}
+            }
+    </style>
+</head>
+<body>
+    <!-- NAVBAR boshlandi -->
+    <header>
+        <div class="navbar">
+            <img class="logo-1" src="Imagess/logo-1.png" alt="#">
+            <h2 class="logo">Halloween</h2>
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Candy</a></li>
+                <li><a href="#">New</a></li>
+                <li><a href="#" class="btn-outline">Support</a></li>
+            </ul>
+        </div>
+    </header>
+    <!-- NAVBAR tugadi -->
+                            <!-- BODY asosiy qismi boshlandi -->
+    <section class="hero">
+        <div class="hero-img">
+            <img src="Imagess/home1-img.png" alt="Home-1">
+            <p>The Labu "Reiza" <br> The Living Pumpkin</p>
+        </div>
+        <div class="hero-text">
+            <h5>#1 TOP SCARIEST GHOST</h5>
+            <h1>UOOOO <br> TRICK OR <br> TREAT!!</h1>
+            <p> Hi, I'm Reiza, people call me "El Labu". I am currently
+             trying to learn something new, building my own bike with
+             parts made only in Malaysia.</p>
+             <div class="buttons">
+                <a href="#" class="btn-bookNow">Book Now</a>
+             </div>
+        </div>
+    </section>
+                             <!-- BODY asosiy qismi tugadi -->
+    <section class="category">
+        <h2>Favorite Scare <br> Category</h2>
+
+        <div class="category-container">
+            <div class="category-box">
+                <img src="Imagess/category1-img.png" alt="Ghost">
+                <h3>Ghosts</h3>
+                <p>Choose the ghosts, the scariest there are.</p>
+            </div>
+
+            <div class="category-box">
+                <img src="Imagess/category2-img.png" alt="Pumpkin">
+                <h3>Pumpkins</h3>
+                <p>You look at the scariest pumpkins there is.</p>
+            </div>
+            
+            <div class="category-box">
+                <img src="Imagess/category3-img.png" alt="Witch-hat">
+                <h3>Witch Hat</h3>
+                <p>Pick the most stylish witch hats out there.</p>
+            </div>
+            </div>
+    </section>
+
+    <section>
+            <div class="midl-container">
+            <div class="container-box">
+                <h2>About Halloween <br> Night</h2>
+            <p>Night of all the saints, or all the dead, is celebrated on October 31 and it is a very fun international celebration, this celebration comes from ancient origins, and is already celebrated by everyone.</p>   
+        <br> <br> <a href="#" class="button-midl">Know more</a>
+        </div>
+            <img src="Imagess/about-img.png" alt="">
+            </div>
+            </div>
+    </section>
+</body>
+</html>
